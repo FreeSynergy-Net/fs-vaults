@@ -97,3 +97,39 @@ elem = "message:vault-audit-empty-text/en"
 key = "vault-audit-empty-text"
 lang = "en"
 text = "Who did what to the vault, and when, appears here."
+
+[[message]]
+elem = "message:channel-label/en"
+key = "channel-label"
+lang = "en"
+text = "Action"
+
+[[message]]
+elem = "message:channel-label/de"
+key = "channel-label"
+lang = "de"
+text = "Aktion"
+
+[[message]]
+elem = "message:field-columns/en"
+key = "field-columns"
+lang = "en"
+text = "When"
+
+[[message]]
+elem = "message:field-columns/de"
+key = "field-columns"
+lang = "de"
+text = "Wann"
+
+[[message]]
+elem = "message:field-state/en"
+key = "field-state"
+lang = "en"
+text = "Who"
+
+[[message]]
+elem = "message:field-state/de"
+key = "field-state"
+lang = "de"
+text = "Wer"

@@ -97,3 +97,39 @@ elem = "message:vault-list-empty-text/en"
 key = "vault-list-empty-text"
 lang = "en"
 text = "Name, place and date of the secrets appear here, never their value."
+
+[[message]]
+elem = "message:channel-label/en"
+key = "channel-label"
+lang = "en"
+text = "Name"
+
+[[message]]
+elem = "message:channel-label/de"
+key = "channel-label"
+lang = "de"
+text = "Name"
+
+[[message]]
+elem = "message:field-columns/en"
+key = "field-columns"
+lang = "en"
+text = "Created"
+
+[[message]]
+elem = "message:field-columns/de"
+key = "field-columns"
+lang = "de"
+text = "Angelegt"
+
+[[message]]
+elem = "message:field-state/en"
+key = "field-state"
+lang = "en"
+text = "State"
+
+[[message]]
+elem = "message:field-state/de"
+key = "field-state"
+lang = "de"
+text = "Zustand"
